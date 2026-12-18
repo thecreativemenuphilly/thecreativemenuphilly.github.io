@@ -24,10 +24,10 @@
 /* VOICE occasion: the diner after closing, lights low, friends still in the booth; warm and a little playful
    IDEA a diner menu left on a candlelit table in a bookshop: picks are dishes, meetups are order tickets, joining is pulling up a stool
    PICTURE full-bleed candlelit photo with a wood-framed chalkboard of specials, ending on a band of red gingham fabric
-   COLOUR white and blush by day, espresso by night; cherry red leads, mustard accent, espresso ink
+   COLOUR white and blush by day, espresso by night; cherry red leads, mustard accent, espresso ink; dark panels and icons are chocolate (--choc), never black
    TYPE Shrikhand signage + Fraunces italic for menu lines + DM Sans text
    LAYOUT photo hero with title low left, chalkboard right; gingham band; menu card on blush; photo-and-text bands; phone stacks title, board, content */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100d);--ink:light-dark(#24150f,#f6ebe3);--soft:light-dark(#6b564d,#c0aca2);--card:light-dark(#ffffff,#211814);--line:light-dark(#efdcd5,#3b2b24);--red:light-dark(#b0102b,#ef5a6f);--redbg:#9c0e26;--mus:#f4b400;--blush:light-dark(#f8e4df,#2a1b19);--esp:#1c130f}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#16100d);--ink:light-dark(#24150f,#f6ebe3);--soft:light-dark(#6b564d,#c0aca2);--card:light-dark(#ffffff,#211814);--line:light-dark(#efdcd5,#3b2b24);--red:light-dark(#b0102b,#ef5a6f);--redbg:#9c0e26;--mus:#f4b400;--blush:light-dark(#f8e4df,#2a1b19);--choc:#1f0f08}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -44,7 +44,7 @@ a{color:inherit}
 .btn:hover{filter:brightness(1.08)}
 .btn.alt{background:transparent;color:var(--red)}
 .btn:focus-visible,.chip:focus-visible,input:focus-visible,textarea:focus-visible,a:focus-visible{outline:3px solid var(--mus);outline-offset:3px}
-.photo{border-radius:10px;overflow:hidden;background:var(--esp)}
+.photo{border-radius:10px;overflow:hidden;background:var(--choc)}
 .photo img{width:100%;height:100%;object-fit:cover}
 .check{height:14px;background:repeating-conic-gradient(var(--redbg) 0 25%,#fff 0 50%) 0 0/14px 14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
@@ -58,7 +58,7 @@ a{color:inherit}
 .top nav a.join{background:var(--mus);color:#1c130f}
 @media(max-width:720px){.top nav a:not(.join){display:none}}
 
-.hero{position:relative;color:#fff;background:var(--esp);display:grid;align-items:end;padding:0}
+.hero{position:relative;color:#fff;background:var(--choc);display:grid;align-items:end;padding:0}
 .hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
 .hero::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(28,19,15,.2) 0%,rgba(28,19,15,.4) 45%,rgba(28,19,15,.9) 100%)}
 .hero .wrap{position:relative;width:100%;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px 56px;align-items:end;padding:clamp(110px,20vh,200px) max(5vw,16px) clamp(32px,5vw,56px)}
@@ -67,13 +67,13 @@ a{color:inherit}
 .cta{display:flex;gap:10px;flex-wrap:wrap}
 .hero .btn{background:var(--mus);border-color:var(--mus);color:#1c130f}
 .hero .btn.alt{background:transparent;border-color:#fff;color:#fff}
-.board{background:#1f1d1c;color:#f4efe6;border-radius:10px;padding:22px 24px 24px;border:8px solid #5a3a22;box-shadow:inset 0 0 0 2px #2c2a29,0 10px 30px rgba(0,0,0,.35)}
+.board{background:var(--choc);color:#f4efe6;border-radius:10px;padding:22px 24px 24px;border:8px solid #4a2d1a;box-shadow:inset 0 0 0 2px #140904,0 10px 30px rgba(0,0,0,.35)}
 .board h3{font-size:26px;color:var(--mus)}
 .board small{color:#bdb4ab;font-size:14px}
 .board ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:8px}
 .board li{display:flex;align-items:baseline;gap:8px}
 .board li span:first-child{font-weight:700;white-space:nowrap}
-.board li i{flex:1;border-bottom:2px dotted #6e6660;transform:translateY(-4px)}
+.board li i{flex:1;border-bottom:2px dotted #9a7d6a;transform:translateY(-4px)}
 .board li span:last-child{color:#bdb4ab;white-space:nowrap}
 .cloth{display:block;width:100%;height:clamp(130px,17vw,210px);background:var(--blush);object-fit:cover;object-position:50% 50%}
 @media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -115,7 +115,7 @@ a{color:inherit}
 @media(max-width:860px){.how .wrap{grid-template-columns:minmax(0,1fr)}.how .photo{min-height:0;aspect-ratio:4/3}}
 @media(max-width:520px){.steps{grid-template-columns:minmax(0,1fr)}}
 
-.meet{background:var(--esp);color:#f6ebe3;position:relative;overflow:hidden}
+.meet{background:var(--choc);color:#f6ebe3;position:relative;overflow:hidden}
 .meet::before{content:"";position:absolute;width:560px;height:560px;right:-140px;top:-220px;background:radial-gradient(circle,rgba(244,180,0,.22),transparent 65%);pointer-events:none}
 .meet .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,56px);align-items:center}
 .meet h2{color:var(--mus)}
@@ -125,7 +125,7 @@ a{color:inherit}
 .cal div::before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:radial-gradient(circle at 4px 0,transparent 4px,var(--redbg) 4.5px) 0 0/8px 8px}
 .cal div span{display:block;font-family:Shrikhand,Georgia,serif;font-size:24px;color:var(--redbg);margin-top:6px}
 .cal div small{display:block;color:#6b564d;font-size:13px;margin-top:2px}
-.philly{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;border-top:1px solid #3b2b24;padding-top:26px}
+.philly{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;border-top:1px solid #6e4a36;padding-top:26px}
 .philly .tag{font-size:13px;font-weight:700;background:var(--mus);color:#1c130f;border-radius:999px;padding:4px 12px}
 .philly p{margin:0;flex:1 1 34ch;color:#e6d5cb}
 @media(max-width:760px){.meet .wrap{grid-template-columns:minmax(0,1fr)}}
@@ -133,11 +133,11 @@ a{color:inherit}
 
 .local .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(24px,5vw,64px);align-items:center}
 .local .photo{aspect-ratio:4/5}
-.local .board{margin-top:24px;box-shadow:inset 0 0 0 2px #2c2a29}
+.local .board{margin-top:24px;box-shadow:inset 0 0 0 2px #140904}
 .spot{margin:16px 0 0;max-width:60ch}
 .local .cta{margin-top:22px}
 .local figure{margin:0;position:relative}
-.local figcaption{position:absolute;left:10px;bottom:10px;background:rgba(28,19,15,.8);color:#f6ebe3;font-size:13px;padding:4px 10px;border-radius:999px}
+.local figcaption{position:absolute;left:10px;bottom:10px;background:rgba(31,15,8,.9);color:#f6ebe3;font-size:13px;padding:4px 10px;border-radius:999px}
 @media(max-width:760px){.local .wrap{grid-template-columns:minmax(0,1fr)}.local .photo{aspect-ratio:4/3;order:-1}}
 
 .joinb{background:var(--redbg);color:#fff}
@@ -163,7 +163,7 @@ textarea{min-height:92px;resize:vertical}
 @media(max-width:760px){.opts,.joinb .head{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.row{grid-template-columns:minmax(0,1fr)}}
 
-footer{background:var(--esp);color:#e6d5cb}
+footer{background:var(--choc);color:#e6d5cb}
 footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
 footer .logo{font-size:26px}
 footer small{display:block;color:#ab968c;font-size:14px;margin-top:4px}
@@ -221,8 +221,8 @@ footer nav a:hover{border-color:var(--mus)}
       <p class="lede">Think of it as a dinner where every guest brings a dish. Nobody eats the same thing, and that's what makes the conversation good.</p>
       <ol class="steps">
         <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#9c0e26"/><path d="M18 28h20M28 18v20" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg><b>Suggest a dish</b><p>Members add favorites to the menu each season, in any format.</p></li>
-        <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#f4b400"/><path d="M17 29l7 7 15-16" stroke="#1c130f" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Pick your plate</b><p>Choose whatever speaks to you. Everyone's plate looks a little different.</p></li>
-        <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#1c130f"/><circle cx="21" cy="25" r="6" fill="#f6ebe3"/><circle cx="35" cy="25" r="6" fill="#f6ebe3"/><path d="M12 41c3-6 15-6 18 0M26 41c3-6 15-6 18 0" stroke="#f6ebe3" stroke-width="4" fill="none"/></svg><b>Meet up</b><p>Join the video call from anywhere, trade recommendations, and leave with your next favorite thing.</p></li>
+        <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#f4b400"/><path d="M17 29l7 7 15-16" stroke="#1f0f08" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><b>Pick your plate</b><p>Choose whatever speaks to you. Everyone's plate looks a little different.</p></li>
+        <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#1f0f08"/><circle cx="21" cy="25" r="6" fill="#f6ebe3"/><circle cx="35" cy="25" r="6" fill="#f6ebe3"/><path d="M12 41c3-6 15-6 18 0M26 41c3-6 15-6 18 0" stroke="#f6ebe3" stroke-width="4" fill="none"/></svg><b>Meet up</b><p>Join the video call from anywhere, trade recommendations, and leave with your next favorite thing.</p></li>
         <li><svg viewBox="0 0 56 56" aria-hidden="true"><circle cx="28" cy="28" r="26" fill="#e9a6b0"/><path d="M28 14l4 9 10 1-7.5 6.5 2.3 9.8L28 35l-8.8 5.3 2.3-9.8L14 24l10-1z" fill="#9c0e26"/></svg><b>Take a turn</b><p>Co-host a meetup, run a Stories takeover or join the content crew. The club is run by its members.</p></li>
       </ol>
     </div>
